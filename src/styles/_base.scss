@@ -1,0 +1,18 @@
+/* src/styles/_base.scss */
+@import "./variables";
+
+/* A few global refinements that sit on top of Tailwind's preflight. */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #e5e7eb; /* gray-200 */
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(109, 40, 217, 0.35), transparent 55%),
+              radial-gradient(900px 500px at 90% 10%, rgba(14, 165, 233, 0.28), transparent 50%),
+              #050914;
+}
+
+::selection {
+  background: rgba(109, 40, 217, 0.45);
+}

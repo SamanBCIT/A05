@@ -1,0 +1,16 @@
+/* src/styles/main.scss
+   Tailwind handles layout/spacing/typography utilities.
+   Sass adds reusable component skins + small global refinements. */
+
+@import "./variables";
+@import "./mixins";
+@import "./placeholders";
+
+/* Tailwind output */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sass output */
+@import "./base";
+@import "./components";

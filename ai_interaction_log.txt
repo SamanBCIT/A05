@@ -1,0 +1,17 @@
+ai_interaction_log.txt
+
+Session 1 — 2026-02-17
+Prompt(s)
+- "Convert my A04 news-style homepage into a single-page portfolio landing page using Vite + Tailwind + Sass."
+- "Set up Tailwind + PostCSS config for Vite and create an SCSS architecture with partials, variables, mixins, and placeholders."
+- "Create a scannable layout with anchored nav + hero + about + skills + 4 project cards + timeline + contact section."
+
+What I accepted / modified / rejected
+- Accepted: overall project scaffold, Tailwind + Sass integration approach, and section layout.
+- Modified: replaced placeholder content with my own details (name, links, experience) and adjusted wording for my submission.
+- Modified: tuned spacing/typography utilities to match my design preferences.
+- Rejected: any internal project detail pages (assignment requires single page only).
+
+Notes
+- Tailwind used for layout/spacing/responsiveness; Sass used for reusable component skins (btn/card/tag/timeline).
+- Verified: `node_modules/` is not included in the submission zip.

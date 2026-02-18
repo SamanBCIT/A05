@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Landing Page</title>
+  </head>
+
+  <body class="min-h-screen font-sans antialiased">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header -->
+    <header
+      class="sticky top-0 z-50 border-b border-white/10 bg-black/30 backdrop-blur"
+    >
+      <div
+        class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6"
+      >
+        <a
+          href="#top"
+          class="group inline-flex items-center gap-3 text-white no-underline"
+        >
+          <span
+            class="inline-flex h-10 w-10 items-center justify-center rounded-2xl border border-white/10 bg-white/5"
+          >
+            <span aria-hidden="true" class="text-lg font-black tracking-tight"
+              >SK</span
+            >
+          </span>
+          <span class="leading-tight">
+            <span class="block text-sm text-white/70">Portfolio</span>
+            <span class="block text-base font-semibold">
+              <span class="brand-gradient">Saman Kayhanian</span>
+            </span>
+          </span>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden items-center gap-6 md:flex" aria-label="Primary">
+          <a
+            class="text-sm text-white/80 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30 focus-visible:ring-offset-2 focus-visible:ring-offset-black/30"
+            href="#about"
+            >About</a
+          >
+          <a
+            class="text-sm text-white/80 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30 focus-visible:ring-offset-2 focus-visible:ring-offset-black/30"
+            href="#skills"
+            >Skills</a
+          >
+          <a
+            class="text-sm text-white/80 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30 focus-visible:ring-offset-2 focus-visible:ring-offset-black/30"
+            href="#projects"
+            >Projects</a
+          >
+          <a
+            class="text-sm text-white/80 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30 focus-visible:ring-offset-2 focus-visible:ring-offset-black/30"
+            href="#experience"
+            >Experience</a
+          >
+          <a class="btn btn--ghost" href="#contact">Contact</a>
+        </nav>
+
+        <!-- Mobile nav button -->
+        <button
+          id="menuButton"
+          class="inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-3 py-2 text-sm font-semibold text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30 focus-visible:ring-offset-2 focus-visible:ring-offset-black/30 md:hidden"
+          aria-controls="mobileNav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          Menu
+        </button>
+      </div>
+
+      <!-- Mobile nav panel -->
+      <div
+        id="mobileNav"
+        class="hidden border-t border-white/10 bg-black/40 px-4 py-3 backdrop-blur md:hidden"
+      >
+        <nav class="mx-auto flex max-w-6xl flex-col gap-2" aria-label="Mobile">
+          <a
+            class="rounded-xl px-3 py-2 text-sm text-white/85 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30"
+            href="#about"
+            >About</a
+          >
+          <a
+            class="rounded-xl px-3 py-2 text-sm text-white/85 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30"
+            href="#skills"
+            >Skills</a
+          >
+          <a
+            class="rounded-xl px-3 py-2 text-sm text-white/85 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30"
+            href="#projects"
+            >Projects</a
+          >
+          <a
+            class="rounded-xl px-3 py-2 text-sm text-white/85 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30"
+            href="#experience"
+            >Experience</a
+          >
+          <a
+            class="rounded-xl px-3 py-2 text-sm text-white/85 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/30"
+            href="#contact"
+            >Contact</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6">
+      <!-- Hero -->
+      <section id="top" class="grid gap-8 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-7">
+          <p class="section-title__kicker mb-3">Junior software developer</p>
+          <h1
+            class="text-balance text-4xl font-extrabold tracking-tight sm:text-5xl"
+          >
+            Building clean, scannable interfaces and reliable backends with
+            <span class="brand-gradient">Vite + Tailwind + Sass</span>.
+          </h1>
+
+          <p
+            class="mt-4 max-w-xl text-pretty text-base leading-relaxed text-white/75"
+          >
+            This single-page portfolio is a refactor of my A04 news-style
+            homepage into an information-dense landing page. It focuses on
+            layout, component patterns, and responsive UX (no internal project
+            pages).
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a class="btn btn--primary" href="#projects">See projects</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+            <a
+              class="btn btn--ghost"
+              href="https://github.com/"
+              target="_blank"
+              rel="noreferrer"
+              >GitHub</a
+            >
+          </div>
+
+          <dl class="mt-8 grid gap-4 sm:grid-cols-3">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <dt class="text-xs uppercase tracking-wider text-white/60">
+                Focus
+              </dt>
+              <dd class="mt-1 text-sm font-semibold">Front-end + .NET</dd>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <dt class="text-xs uppercase tracking-wider text-white/60">
+                Strength
+              </dt>
+              <dd class="mt-1 text-sm font-semibold">Scannable UI</dd>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-4">
+              <dt class="text-xs uppercase tracking-wider text-white/60">
+                Location
+              </dt>
+              <dd class="mt-1 text-sm font-semibold">Vancouver, BC</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="card overflow-hidden">
+            <div class="card__media">
+              <img
+                src="/src/assets/headline.avif"
+                alt="Abstract headline image used as a hero banner"
+              />
+            </div>
+            <div class="card__body">
+              <p class="text-sm text-white/70">
+                <span class="font-semibold text-white">Quick highlights:</span>
+                semantic structure, anchored navigation, responsive grids, and
+                reusable Sass components layered on Tailwind utilities.
+              </p>
+              <ul class="mt-4 grid gap-2 text-sm text-white/80">
+                <li class="flex items-center gap-2">
+                  <span
+                    aria-hidden="true"
+                    class="h-2 w-2 rounded-full bg-violet-400"
+                  ></span>
+                  Vite build pipeline (dev/build/preview)
+                </li>
+                <li class="flex items-center gap-2">
+                  <span
+                    aria-hidden="true"
+                    class="h-2 w-2 rounded-full bg-sky-400"
+                  ></span>
+                  Tailwind for layout + responsive behavior
+                </li>
+                <li class="flex items-center gap-2">
+                  <span
+                    aria-hidden="true"
+                    class="h-2 w-2 rounded-full bg-emerald-400"
+                  ></span>
+                  Sass partials, mixins, placeholders, variables
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="mt-14 scroll-mt-24">
+        <header class="mb-6">
+          <p class="section-title__kicker">About</p>
+          <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">
+            A short intro
+          </h2>
+        </header>
+
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <p class="text-pretty leading-relaxed text-white/80">
+              I’m a junior developer focused on building clean, responsive
+              interfaces and dependable backend services. I like turning dense
+              information into layouts that are easy to scan, with consistent
+              spacing, typography, and reusable components. Right now I’m
+              sharpening my Vite workflow, Tailwind patterns, and Sass
+              architecture while building portfolio-ready projects.
+            </p>
+          </div>
+
+          <aside class="lg:col-span-4">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+              <h3 class="text-sm font-bold">What I optimize for</h3>
+              <ul class="mt-3 space-y-2 text-sm text-white/80">
+                <li>• Clear visual hierarchy</li>
+                <li>• Fast scanning (cards, grids, headings)</li>
+                <li>• Accessible interactions (focus states)</li>
+                <li>• Maintainable styling (utilities + Sass)</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="mt-14 scroll-mt-24">
+        <header class="mb-6">
+          <p class="section-title__kicker">Skills</p>
+          <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">
+            Grouped for fast scanning
+          </h2>
+        </header>
+
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div class="card">
+            <div class="card__body">
+              <h3 class="card__title text-lg">Front-end</h3>
+              <p class="card__desc mt-1 text-sm">
+                Structure + styling + responsive UI patterns.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag tag--accent">Tailwind</span>
+                <span class="tag">Sass</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Vite</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__body">
+              <h3 class="card__title text-lg">Back-end</h3>
+              <p class="card__desc mt-1 text-sm">
+                APIs, data, and server-side fundamentals.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">C#</span>
+                <span class="tag">.NET</span>
+                <span class="tag">ASP.NET</span>
+                <span class="tag">SQL</span>
+                <span class="tag">REST</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__body">
+              <h3 class="card__title text-lg">Tools</h3>
+              <p class="card__desc mt-1 text-sm">
+                Workflow and collaboration essentials.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">Git/GitHub</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Chrome DevTools</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="mt-14 scroll-mt-24">
+        <header
+          class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between"
+        >
+          <div>
+            <p class="section-title__kicker">Projects</p>
+            <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">
+              Four highlights
+            </h2>
+          </div>
+          <p class="max-w-xl text-sm text-white/70">
+            Cards include a short description and tech tags. External links are
+            optional; there are no internal detail pages.
+          </p>
+        </header>
+
+        <div class="grid gap-5 md:grid-cols-2">
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="/src/assets/app.jpg"
+                alt="Laptop showing a web application interface"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title text-lg">Portfolio Landing Page</h3>
+              <p class="card__desc mt-2 text-sm">
+                A single-page, information-dense portfolio with anchored
+                navigation, responsive layout, and a clean styling architecture.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag tag--accent">Vite</span>
+                <span class="tag">Tailwind</span>
+                <span class="tag">Sass</span>
+                <span class="tag">Responsive UI</span>
+              </div>
+              <div class="mt-5 flex flex-wrap gap-3">
+                <a
+                  class="btn btn--ghost"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Repo</a
+                >
+                <a class="btn btn--ghost" href="#contact">Contact</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="/src/assets/cybersecurity.jpg"
+                alt="Cybersecurity themed image representing an app or security project"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title text-lg">News-Style Homepage (A04)</h3>
+              <p class="card__desc mt-2 text-sm">
+                The original A04 layout refactored into a portfolio: reused
+                visual density, improved hierarchy, and rebuilt components.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Layout</span>
+                <span class="tag">Refactor</span>
+              </div>
+              <div class="mt-5 flex flex-wrap gap-3">
+                <a class="btn btn--ghost" href="#about">What changed</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="/src/assets/GPU.jpg"
+                alt="Computer hardware image representing a performance or tooling project"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title text-lg">API + Data Project</h3>
+              <p class="card__desc mt-2 text-sm">
+                A small API project with basic CRUD patterns, validation, and
+                structured data output (details summarized in README).
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">C#</span>
+                <span class="tag">.NET</span>
+                <span class="tag tag--accent">REST</span>
+                <span class="tag">SQL</span>
+              </div>
+              <div class="mt-5 flex flex-wrap gap-3">
+                <a
+                  class="btn btn--ghost"
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >LinkedIn</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="/src/assets/headline.avif"
+                alt="Abstract news headline image representing a UI component library or design system"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title text-lg">Component Patterns</h3>
+              <p class="card__desc mt-2 text-sm">
+                Reusable buttons, tags, cards, and a timeline component built
+                with Sass partials (variables, mixins, placeholders).
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">Sass partials</span>
+                <span class="tag">Mixins</span>
+                <span class="tag">Placeholders</span>
+                <span class="tag tag--accent">UX</span>
+              </div>
+              <div class="mt-5 flex flex-wrap gap-3">
+                <a class="btn btn--ghost" href="#skills">Skills</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience / Education -->
+      <section id="experience" class="mt-14 scroll-mt-24">
+        <header class="mb-6">
+          <p class="section-title__kicker">Experience / Education</p>
+          <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">
+            Timeline
+          </h2>
+        </header>
+
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <ol class="timeline space-y-6">
+              <li class="timeline__item">
+                <div class="card p-5">
+                  <p class="text-xs uppercase tracking-wider text-white/60">
+                    2025 – Present
+                  </p>
+                  <h3 class="mt-2 text-lg font-bold">
+                    Software Development Student
+                  </h3>
+                  <p class="mt-2 text-sm text-white/75">
+                    Coursework in web fundamentals, responsive design, and
+                    backend development. Projects emphasize clean structure and
+                    maintainable styling.
+                  </p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="card p-5">
+                  <p class="text-xs uppercase tracking-wider text-white/60">
+                    2024 – 2025
+                  </p>
+                  <h3 class="mt-2 text-lg font-bold">Independent Projects</h3>
+                  <p class="mt-2 text-sm text-white/75">
+                    Built small apps to practice Git workflow, component-based
+                    styling, and deploying static sites.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="lg:col-span-5">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+              <h3 class="text-sm font-bold">Education snapshot</h3>
+              <ul class="mt-3 space-y-2 text-sm text-white/80">
+                <li>
+                  <span class="font-semibold text-white">Program:</span>
+                  Software Development (SSDP)
+                </li>
+                <li>
+                  <span class="font-semibold text-white">Topics:</span>
+                  HTML/CSS, JS, Git, C#, .NET
+                </li>
+                <li>
+                  <span class="font-semibold text-white">Current:</span> Vite +
+                  Tailwind + Sass architecture
+                </li>
+              </ul>
+              <p class="mt-4 text-xs text-white/60">
+                Replace the entries above with your real experience/education
+                details before submitting.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="mt-14 scroll-mt-24">
+        <header class="mb-6">
+          <p class="section-title__kicker">Contact</p>
+          <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">
+            Let’s talk
+          </h2>
+        </header>
+
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <div class="card p-6">
+              <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                <a
+                  class="btn btn--primary justify-center"
+                  href="mailto:skayhanian@my.bcit.ca"
+                >
+                  Email: skayhanian@my.bcit.ca
+                </a>
+                <a
+                  class="btn btn--ghost justify-center"
+                  href="https://github.com/SamanBCIT"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub Profile
+                </a>
+                <a
+                  class="btn btn--ghost justify-center"
+                  href="https://www.linkedin.com/in/samankayhanian/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  LinkedIn Profile
+                </a>
+                <a class="btn btn--ghost justify-center" href="#top">
+                  Back to top
+                </a>
+              </div>
+
+              <p class="mt-5 text-xs text-white/60">
+                Tip: update the placeholder email, GitHub, and LinkedIn links in
+                <code class="rounded bg-white/10 px-1 py-0.5">index.html</code>.
+              </p>
+            </div>
+          </div>
+
+          <aside class="lg:col-span-5">
+            <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
+              <h3 class="text-sm font-bold">Tailwind vs Sass (summary)</h3>
+              <ul class="mt-3 space-y-2 text-sm text-white/80">
+                <li>
+                  • Tailwind: layout grids, spacing, typography, responsiveness
+                </li>
+                <li>
+                  • Sass: reusable component skins (btn, card, tag, timeline)
+                </li>
+                <li>
+                  • Sass partials reduce repetition and keep styles maintainable
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-black/20">
+      <div
+        class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-white/70 sm:px-6 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <p>
+          © <span id="year"></span> Saman Kayhanian. Built with Vite, Tailwind,
+          and Sass.
+        </p>
+        <p class="text-xs text-white/50">
+          Single-page portfolio landing page — no internal project detail pages.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
